@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+databases[sqlite]
+python-dotenv
+langchain
+openai
+# optional wrapper if your code expects it
+langchain-openai
+langchain-community
+pypdf
+rank-bm25
+transformers
+torch
+# add other packages your app needs (faiss-cpu may require special install)

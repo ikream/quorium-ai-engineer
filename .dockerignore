@@ -1,0 +1,18 @@
+# Node and build artifacts
+**/.next
+**/dist
+**/build
+
+# Python / backend artifacts
+backend/.venv
+**/__pycache__
+**/*.pyc
+
+# VCS, editor, env
+.git
+.env
+.env*.local
+.vscode
+.DS_Store
+*.log
+README.md
